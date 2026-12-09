@@ -1,0 +1,80 @@
+{
+  "mode": "synthetic_demo",
+  "ownership_roots": 6,
+  "terminal_status_counts": {
+    "reported_person": 4,
+    "circular_control_path": 1,
+    "no_supplied_psc_record": 1,
+    "protected_record": 1,
+    "unresolved_corporate_jurisdiction_or_id": 1
+  },
+  "labelled_cases": 28,
+  "threshold_evaluation": [
+    {
+      "threshold": 70,
+      "tp": 14,
+      "fp": 10,
+      "fn": 0,
+      "tn": 4,
+      "precision": 0.5833,
+      "recall": 1.0,
+      "false_positive_rate": 0.7143,
+      "true_target_recall": 1.0,
+      "top1_true_target_rate": 1.0,
+      "alerts": 24
+    },
+    {
+      "threshold": 80,
+      "tp": 14,
+      "fp": 9,
+      "fn": 0,
+      "tn": 5,
+      "precision": 0.6087,
+      "recall": 1.0,
+      "false_positive_rate": 0.6429,
+      "true_target_recall": 1.0,
+      "top1_true_target_rate": 1.0,
+      "alerts": 23
+    },
+    {
+      "threshold": 85,
+      "tp": 14,
+      "fp": 3,
+      "fn": 0,
+      "tn": 11,
+      "precision": 0.8235,
+      "recall": 1.0,
+      "false_positive_rate": 0.2143,
+      "true_target_recall": 1.0,
+      "top1_true_target_rate": 1.0,
+      "alerts": 17
+    },
+    {
+      "threshold": 90,
+      "tp": 14,
+      "fp": 3,
+      "fn": 0,
+      "tn": 11,
+      "precision": 0.8235,
+      "recall": 1.0,
+      "false_positive_rate": 0.2143,
+      "true_target_recall": 1.0,
+      "top1_true_target_rate": 1.0,
+      "alerts": 17
+    },
+    {
+      "threshold": 95,
+      "tp": 12,
+      "fp": 3,
+      "fn": 2,
+      "tn": 11,
+      "precision": 0.8,
+      "recall": 0.8571,
+      "false_positive_rate": 0.2143,
+      "true_target_recall": 0.8571,
+      "top1_true_target_rate": 0.8571,
+      "alerts": 15
+    }
+  ],
+  "limitations": "Small synthetic scenarios, not an estimate of real-world performance."
+}
